@@ -54,13 +54,13 @@ Durante o desenvolvimento, foram utilizados diversos conceitos fundamentais de P
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+git clone https://github.com/fernandolth/Calculadora.git
 ```
 
 ### 2. Entre na pasta do projeto
 
 ```bash
-cd NOME-DO-REPOSITORIO
+cd Calculadora
 ```
 
 ### 3. Execute o programa
